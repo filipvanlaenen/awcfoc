@@ -84,6 +84,13 @@ areaConfigurations:
     nl: "Cookeilanden"
     no: "Cookøyene"
 - areaCode: "fj"
+  csvConfiguration:
+    electoralListIds:
+    - "FJ201401"
+    - "FJ201301"
+    - "FJ198501"
+    - "FJ201302"
+    - "FJ196801"
   electedBodies:
   - id: "hr"
     defunct: true
