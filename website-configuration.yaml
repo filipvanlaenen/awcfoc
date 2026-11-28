@@ -91,6 +91,8 @@ areaConfigurations:
     - "FJ198501"
     - "FJ201302"
     - "FJ196801"
+    - "FJ201701"
+    - "FJ201801"
   electedBodies:
   - id: "hr"
     defunct: true
