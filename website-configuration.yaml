@@ -83,6 +83,53 @@ areaConfigurations:
     fr: "Îles Cook"
     nl: "Cookeilanden"
     no: "Cookøyene"
+- areaCode: "fj"
+  electedBodies:
+  - id: "hr"
+    defunct: true
+    electionDates:
+    - "1972"
+    - "1977-03"
+    - "1977-09"
+    - "1982"
+    - "1987"
+    - "1992"
+    - "1994"
+    - "1999"
+    - "2001"
+    - "2006-05-15"
+    properNames:
+      en: "House of Representatives"
+      fj: "Matabose ni Mata"
+    translatedNames:
+      de: "Repräsentantenhaus"
+      eo: "Ĉambro de Reprezentantoj"
+      fr: "Chambre des représentants"
+      nl: "Huis van Afgevaardigden"
+      no: "Representantenes hus"
+  - id: "par"
+    electionDates:
+    - "2014-09-17"
+    - "2018-11-14"
+    - "2022-12-14"
+    - "≤2027-02-06"
+    properNames:
+      en: "Parliament"
+      hif: "संसद"
+      fj: "Palimedi"
+    translatedNames:
+      de: "Parlament"
+      eo: "Parlamento"
+      fr: "Parlement"
+      nl: "Parlement"
+      no: "Parlament"
+  translations:
+    de: "Fidschi"
+    en: "Fiji"
+    eo: "Fiĝioj"
+    fr: "Fidji"
+    nl: "Fiji"
+    no: "Fiji"
 - areaCode: "fm"
   elections:
     national:
